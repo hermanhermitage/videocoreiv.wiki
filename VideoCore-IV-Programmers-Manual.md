@@ -36,7 +36,7 @@ Contributors:
 * thubble
 * mgottschlag
 * eizo-san
-* Sarah Ocean
+* Rachel Barker
 
 ## Notes
 1. NOTE: This is in a very early state and is of limited accuracy.  This is an early release by request.
